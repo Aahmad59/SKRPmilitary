@@ -1,0 +1,6 @@
+تشغيل التقديم ولوحة الإدارة للجميع:
+1) سو حساب مجاني في supabase.com وأنشئ مشروع جديد.
+2) افتح SQL Editor والصق محتوى setup.sql واضغط Run.
+3) من Project Settings ثم API انسخ Project URL ومفتاح anon public وحطهم في config.js.
+4) ارفع index.html و app.js و config.js و banner.jpg و music.mp3 للاستضافة.
+لا ترفع setup.sql ولا هذا الملف.
